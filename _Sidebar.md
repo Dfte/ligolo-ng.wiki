@@ -4,4 +4,5 @@
   * [Listeners (Agent Binding/Listening)](./Listeners)
   * [Agent as server (Bind Connection)](./Bind)
   * [Access to agent's local ports (127.0.0.1)](./Localhost)
+  * [Configuring a reverse proxy](./Configuring-a-reverse-proxy)
   * [Misc / FAQ](./Misc)
